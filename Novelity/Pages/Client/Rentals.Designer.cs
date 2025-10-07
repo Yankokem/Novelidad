@@ -345,12 +345,12 @@
             // 
             // rentalBooksPanel
             // 
-            rentalBooksPanel.BackColor = Color.Transparent;
+            rentalBooksPanel.BackColor = Color.LightGray;
             rentalBooksPanel.FlowDirection = FlowDirection.TopDown;
             rentalBooksPanel.Location = new Point(667, 108);
             rentalBooksPanel.Margin = new Padding(0);
             rentalBooksPanel.Name = "rentalBooksPanel";
-            rentalBooksPanel.Size = new Size(942, 717);
+            rentalBooksPanel.Size = new Size(1231, 717);
             rentalBooksPanel.TabIndex = 36;
             rentalBooksPanel.WrapContents = false;
             // 

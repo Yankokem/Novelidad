@@ -98,12 +98,12 @@
             // requestsPanel
             // 
             requestsPanel.AutoSize = true;
-            requestsPanel.BackColor = Color.Transparent;
+            requestsPanel.BackColor = Color.LightGray;
             requestsPanel.FlowDirection = FlowDirection.TopDown;
             requestsPanel.Location = new Point(669, 99);
             requestsPanel.Margin = new Padding(0);
             requestsPanel.Name = "requestsPanel";
-            requestsPanel.Size = new Size(935, 707);
+            requestsPanel.Size = new Size(1231, 707);
             requestsPanel.TabIndex = 38;
             requestsPanel.WrapContents = false;
             // 

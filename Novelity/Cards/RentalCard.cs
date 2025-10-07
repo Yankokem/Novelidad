@@ -107,8 +107,6 @@ namespace Novelity.Cards
                 }
             }
         }
-
-        private void extendRentalBtn_Click(object sender, EventArgs e) { /* skip */ }
         private void returnNowBtn_Click(object sender, EventArgs e) { /* skip */ }
         private void viewDetailsBtn_Click(object sender, EventArgs e) { /* skip */ }
     }

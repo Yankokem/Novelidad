@@ -51,14 +51,16 @@
             overdueIcon = new PictureBox();
             extendedIcon = new PictureBox();
             label16 = new Label();
-            extendRentalBtn = new Button();
-            viewDetailsBtn = new Button();
+            RateBtn = new Button();
             returnNowBtn = new Button();
             label12 = new Label();
             label13 = new Label();
             label11 = new Label();
             label9 = new Label();
             bookPictureBox = new PictureBox();
+            overdueMsg = new Panel();
+            appointedDate = new Label();
+            pictureBox3 = new PictureBox();
             Rent_Card.SuspendLayout();
             flowLayoutPanel1.SuspendLayout();
             borrowersPanel.SuspendLayout();
@@ -72,6 +74,8 @@
             ((System.ComponentModel.ISupportInitialize)overdueIcon).BeginInit();
             ((System.ComponentModel.ISupportInitialize)extendedIcon).BeginInit();
             ((System.ComponentModel.ISupportInitialize)bookPictureBox).BeginInit();
+            overdueMsg.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
             SuspendLayout();
             // 
             // Rent_Card
@@ -82,8 +86,7 @@
             Rent_Card.Controls.Add(rentalIdRental);
             Rent_Card.Controls.Add(borrowersPanel);
             Rent_Card.Controls.Add(statusPanel);
-            Rent_Card.Controls.Add(extendRentalBtn);
-            Rent_Card.Controls.Add(viewDetailsBtn);
+            Rent_Card.Controls.Add(RateBtn);
             Rent_Card.Controls.Add(returnNowBtn);
             Rent_Card.Controls.Add(label12);
             Rent_Card.Controls.Add(label13);
@@ -323,31 +326,18 @@
             label16.Text = "Status";
             label16.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // extendRentalBtn
+            // RateBtn
             // 
-            extendRentalBtn.BackColor = Color.FromArgb(127, 23, 52);
-            extendRentalBtn.FlatStyle = FlatStyle.Flat;
-            extendRentalBtn.Font = new Font("Poppins", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            extendRentalBtn.ForeColor = Color.Transparent;
-            extendRentalBtn.Location = new Point(764, 24);
-            extendRentalBtn.Name = "extendRentalBtn";
-            extendRentalBtn.Size = new Size(150, 35);
-            extendRentalBtn.TabIndex = 45;
-            extendRentalBtn.Text = "Extend Rental";
-            extendRentalBtn.UseVisualStyleBackColor = false;
-            // 
-            // viewDetailsBtn
-            // 
-            viewDetailsBtn.BackColor = Color.FromArgb(127, 23, 52);
-            viewDetailsBtn.FlatStyle = FlatStyle.Flat;
-            viewDetailsBtn.Font = new Font("Poppins", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            viewDetailsBtn.ForeColor = Color.Transparent;
-            viewDetailsBtn.Location = new Point(764, 106);
-            viewDetailsBtn.Name = "viewDetailsBtn";
-            viewDetailsBtn.Size = new Size(150, 35);
-            viewDetailsBtn.TabIndex = 44;
-            viewDetailsBtn.Text = "View Details";
-            viewDetailsBtn.UseVisualStyleBackColor = false;
+            RateBtn.BackColor = Color.FromArgb(127, 23, 52);
+            RateBtn.FlatStyle = FlatStyle.Flat;
+            RateBtn.Font = new Font("Poppins", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            RateBtn.ForeColor = Color.Transparent;
+            RateBtn.Location = new Point(764, 84);
+            RateBtn.Name = "RateBtn";
+            RateBtn.Size = new Size(150, 35);
+            RateBtn.TabIndex = 44;
+            RateBtn.Text = "Rate Book";
+            RateBtn.UseVisualStyleBackColor = false;
             // 
             // returnNowBtn
             // 
@@ -355,7 +345,7 @@
             returnNowBtn.FlatStyle = FlatStyle.Flat;
             returnNowBtn.Font = new Font("Poppins", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             returnNowBtn.ForeColor = Color.Transparent;
-            returnNowBtn.Location = new Point(764, 65);
+            returnNowBtn.Location = new Point(764, 43);
             returnNowBtn.Name = "returnNowBtn";
             returnNowBtn.Size = new Size(150, 35);
             returnNowBtn.TabIndex = 43;
@@ -410,14 +400,48 @@
             bookPictureBox.TabIndex = 5;
             bookPictureBox.TabStop = false;
             // 
+            // overdueMsg
+            // 
+            overdueMsg.Controls.Add(appointedDate);
+            overdueMsg.Controls.Add(pictureBox3);
+            overdueMsg.Dock = DockStyle.Right;
+            overdueMsg.Location = new Point(935, 0);
+            overdueMsg.Name = "overdueMsg";
+            overdueMsg.Size = new Size(202, 160);
+            overdueMsg.TabIndex = 67;
+            // 
+            // appointedDate
+            // 
+            appointedDate.BackColor = Color.FromArgb(127, 23, 52);
+            appointedDate.Font = new Font("Poppins", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            appointedDate.ForeColor = Color.Transparent;
+            appointedDate.Location = new Point(34, 30);
+            appointedDate.Name = "appointedDate";
+            appointedDate.Size = new Size(155, 114);
+            appointedDate.TabIndex = 52;
+            appointedDate.Text = "Your book return is overdue. Please return it as soon as possible to avoid further penalties.";
+            appointedDate.TextAlign = ContentAlignment.TopCenter;
+            // 
+            // pictureBox3
+            // 
+            pictureBox3.Dock = DockStyle.Fill;
+            pictureBox3.Image = Properties.Resources.msg1;
+            pictureBox3.Location = new Point(0, 0);
+            pictureBox3.Name = "pictureBox3";
+            pictureBox3.Size = new Size(202, 160);
+            pictureBox3.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox3.TabIndex = 61;
+            pictureBox3.TabStop = false;
+            // 
             // RentalCard
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            Controls.Add(overdueMsg);
             Controls.Add(Rent_Card);
             Margin = new Padding(0, 0, 0, 20);
             Name = "RentalCard";
-            Size = new Size(929, 160);
+            Size = new Size(1137, 160);
             Rent_Card.ResumeLayout(false);
             Rent_Card.PerformLayout();
             flowLayoutPanel1.ResumeLayout(false);
@@ -435,6 +459,8 @@
             ((System.ComponentModel.ISupportInitialize)overdueIcon).EndInit();
             ((System.ComponentModel.ISupportInitialize)extendedIcon).EndInit();
             ((System.ComponentModel.ISupportInitialize)bookPictureBox).EndInit();
+            overdueMsg.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
             ResumeLayout(false);
         }
 
@@ -446,8 +472,6 @@
         private Label label11;
         private Label label12;
         private Label label13;
-        private Button extendRentalBtn;
-        private Button viewDetailsBtn;
         private Button returnNowBtn;
         private Panel statusPanel;
         private PictureBox overdueIcon;
@@ -470,5 +494,9 @@
         private Label label1;
         private Label label2;
         private FlowLayoutPanel flowLayoutPanel1;
+        private Button RateBtn;
+        private Panel overdueMsg;
+        private Label appointedDate;
+        private PictureBox pictureBox3;
     }
 }

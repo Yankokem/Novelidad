@@ -36,11 +36,6 @@
             bookIDReq = new Label();
             bookPictureBox = new PictureBox();
             panel1 = new Panel();
-            extendedIcon = new PictureBox();
-            rentingIcon = new PictureBox();
-            returnedIcon = new PictureBox();
-            claimBookIcon = new PictureBox();
-            pendingIcon = new PictureBox();
             label3 = new Label();
             label1 = new Label();
             label2 = new Label();
@@ -57,22 +52,35 @@
             returnedBtn = new Button();
             claimedBtn = new Button();
             statusPanel = new Panel();
+            pendingIcon = new PictureBox();
+            returnedIcon = new PictureBox();
+            rentingIcon = new PictureBox();
+            claimBookIcon = new PictureBox();
+            extendedIcon = new PictureBox();
             label16 = new Label();
+            appointedDate = new Label();
+            label5 = new Label();
+            yesBtn = new Button();
+            NoBtn = new Button();
+            requestMsg = new Panel();
+            pictureBox3 = new PictureBox();
             flowLayoutPanel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)overdueIcon).BeginInit();
             ((System.ComponentModel.ISupportInitialize)bookPictureBox).BeginInit();
             panel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)extendedIcon).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)rentingIcon).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)returnedIcon).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)claimBookIcon).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pendingIcon).BeginInit();
             borrowersPanel.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)check).BeginInit();
             ((System.ComponentModel.ISupportInitialize)closeBtn).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             statusPanel.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pendingIcon).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)returnedIcon).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)rentingIcon).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)claimBookIcon).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)extendedIcon).BeginInit();
+            requestMsg.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
             SuspendLayout();
             // 
             // flowLayoutPanel1
@@ -149,66 +157,11 @@
             panel1.Controls.Add(flowLayoutPanel1);
             panel1.Controls.Add(statusPanel);
             panel1.Controls.Add(bookIDReq);
-            panel1.Dock = DockStyle.Fill;
+            panel1.Dock = DockStyle.Left;
             panel1.Location = new Point(0, 0);
             panel1.Name = "panel1";
             panel1.Size = new Size(929, 160);
             panel1.TabIndex = 59;
-            // 
-            // extendedIcon
-            // 
-            extendedIcon.BackColor = Color.Transparent;
-            extendedIcon.Image = Properties.Resources.Extended__1_;
-            extendedIcon.Location = new Point(21, 23);
-            extendedIcon.Name = "extendedIcon";
-            extendedIcon.Size = new Size(92, 31);
-            extendedIcon.SizeMode = PictureBoxSizeMode.Zoom;
-            extendedIcon.TabIndex = 54;
-            extendedIcon.TabStop = false;
-            // 
-            // rentingIcon
-            // 
-            rentingIcon.BackColor = Color.Transparent;
-            rentingIcon.Image = Properties.Resources.Renting1;
-            rentingIcon.Location = new Point(21, 23);
-            rentingIcon.Name = "rentingIcon";
-            rentingIcon.Size = new Size(92, 31);
-            rentingIcon.SizeMode = PictureBoxSizeMode.Zoom;
-            rentingIcon.TabIndex = 50;
-            rentingIcon.TabStop = false;
-            // 
-            // returnedIcon
-            // 
-            returnedIcon.BackColor = Color.Transparent;
-            returnedIcon.Image = Properties.Resources.Returned;
-            returnedIcon.Location = new Point(21, 23);
-            returnedIcon.Name = "returnedIcon";
-            returnedIcon.Size = new Size(92, 31);
-            returnedIcon.SizeMode = PictureBoxSizeMode.Zoom;
-            returnedIcon.TabIndex = 51;
-            returnedIcon.TabStop = false;
-            // 
-            // claimBookIcon
-            // 
-            claimBookIcon.BackColor = Color.Transparent;
-            claimBookIcon.Image = Properties.Resources.Claim_Book;
-            claimBookIcon.Location = new Point(21, 23);
-            claimBookIcon.Name = "claimBookIcon";
-            claimBookIcon.Size = new Size(92, 31);
-            claimBookIcon.SizeMode = PictureBoxSizeMode.Zoom;
-            claimBookIcon.TabIndex = 53;
-            claimBookIcon.TabStop = false;
-            // 
-            // pendingIcon
-            // 
-            pendingIcon.BackColor = Color.Transparent;
-            pendingIcon.Image = Properties.Resources.Pending;
-            pendingIcon.Location = new Point(21, 23);
-            pendingIcon.Name = "pendingIcon";
-            pendingIcon.Size = new Size(92, 31);
-            pendingIcon.SizeMode = PictureBoxSizeMode.Zoom;
-            pendingIcon.TabIndex = 55;
-            pendingIcon.TabStop = false;
             // 
             // label3
             // 
@@ -391,6 +344,61 @@
             statusPanel.Size = new Size(139, 63);
             statusPanel.TabIndex = 51;
             // 
+            // pendingIcon
+            // 
+            pendingIcon.BackColor = Color.Transparent;
+            pendingIcon.Image = Properties.Resources.Pending;
+            pendingIcon.Location = new Point(21, 23);
+            pendingIcon.Name = "pendingIcon";
+            pendingIcon.Size = new Size(92, 31);
+            pendingIcon.SizeMode = PictureBoxSizeMode.Zoom;
+            pendingIcon.TabIndex = 55;
+            pendingIcon.TabStop = false;
+            // 
+            // returnedIcon
+            // 
+            returnedIcon.BackColor = Color.Transparent;
+            returnedIcon.Image = Properties.Resources.Returned;
+            returnedIcon.Location = new Point(21, 23);
+            returnedIcon.Name = "returnedIcon";
+            returnedIcon.Size = new Size(92, 31);
+            returnedIcon.SizeMode = PictureBoxSizeMode.Zoom;
+            returnedIcon.TabIndex = 51;
+            returnedIcon.TabStop = false;
+            // 
+            // rentingIcon
+            // 
+            rentingIcon.BackColor = Color.Transparent;
+            rentingIcon.Image = Properties.Resources.Renting1;
+            rentingIcon.Location = new Point(21, 23);
+            rentingIcon.Name = "rentingIcon";
+            rentingIcon.Size = new Size(92, 31);
+            rentingIcon.SizeMode = PictureBoxSizeMode.Zoom;
+            rentingIcon.TabIndex = 50;
+            rentingIcon.TabStop = false;
+            // 
+            // claimBookIcon
+            // 
+            claimBookIcon.BackColor = Color.Transparent;
+            claimBookIcon.Image = Properties.Resources.Claim_Book;
+            claimBookIcon.Location = new Point(21, 23);
+            claimBookIcon.Name = "claimBookIcon";
+            claimBookIcon.Size = new Size(92, 31);
+            claimBookIcon.SizeMode = PictureBoxSizeMode.Zoom;
+            claimBookIcon.TabIndex = 53;
+            claimBookIcon.TabStop = false;
+            // 
+            // extendedIcon
+            // 
+            extendedIcon.BackColor = Color.Transparent;
+            extendedIcon.Image = Properties.Resources.Extended__1_;
+            extendedIcon.Location = new Point(21, 23);
+            extendedIcon.Name = "extendedIcon";
+            extendedIcon.Size = new Size(92, 31);
+            extendedIcon.SizeMode = PictureBoxSizeMode.Zoom;
+            extendedIcon.TabIndex = 54;
+            extendedIcon.TabStop = false;
+            // 
             // label16
             // 
             label16.AutoSize = true;
@@ -403,25 +411,93 @@
             label16.Text = "Status";
             label16.TextAlign = ContentAlignment.MiddleCenter;
             // 
+            // appointedDate
+            // 
+            appointedDate.BackColor = Color.FromArgb(127, 23, 52);
+            appointedDate.Font = new Font("Poppins", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            appointedDate.ForeColor = Color.Transparent;
+            appointedDate.Location = new Point(35, 7);
+            appointedDate.Name = "appointedDate";
+            appointedDate.Size = new Size(155, 76);
+            appointedDate.TabIndex = 52;
+            appointedDate.Text = "The customer has scheduled a book return for (Date)";
+            appointedDate.TextAlign = ContentAlignment.TopCenter;
+            // 
+            // label5
+            // 
+            label5.BackColor = Color.FromArgb(127, 23, 52);
+            label5.Font = new Font("Poppins", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label5.ForeColor = Color.Transparent;
+            label5.Location = new Point(35, 83);
+            label5.Name = "label5";
+            label5.Size = new Size(153, 41);
+            label5.TabIndex = 61;
+            label5.Text = "has the book been returned?";
+            label5.TextAlign = ContentAlignment.TopCenter;
+            // 
+            // yesBtn
+            // 
+            yesBtn.BackColor = Color.Transparent;
+            yesBtn.FlatStyle = FlatStyle.Flat;
+            yesBtn.Font = new Font("Poppins", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            yesBtn.ForeColor = Color.FromArgb(127, 23, 52);
+            yesBtn.Location = new Point(36, 123);
+            yesBtn.Name = "yesBtn";
+            yesBtn.Size = new Size(73, 31);
+            yesBtn.TabIndex = 66;
+            yesBtn.Text = "Yes";
+            yesBtn.UseVisualStyleBackColor = false;
+            // 
+            // NoBtn
+            // 
+            NoBtn.BackColor = Color.Transparent;
+            NoBtn.FlatStyle = FlatStyle.Flat;
+            NoBtn.Font = new Font("Poppins", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            NoBtn.ForeColor = Color.FromArgb(127, 23, 52);
+            NoBtn.Location = new Point(115, 123);
+            NoBtn.Name = "NoBtn";
+            NoBtn.Size = new Size(73, 31);
+            NoBtn.TabIndex = 67;
+            NoBtn.Text = "No";
+            NoBtn.UseVisualStyleBackColor = false;
+            // 
+            // requestMsg
+            // 
+            requestMsg.Controls.Add(NoBtn);
+            requestMsg.Controls.Add(yesBtn);
+            requestMsg.Controls.Add(label5);
+            requestMsg.Controls.Add(appointedDate);
+            requestMsg.Controls.Add(pictureBox3);
+            requestMsg.Location = new Point(935, 2);
+            requestMsg.Name = "requestMsg";
+            requestMsg.Size = new Size(202, 160);
+            requestMsg.TabIndex = 66;
+            // 
+            // pictureBox3
+            // 
+            pictureBox3.Image = Properties.Resources.msg1;
+            pictureBox3.Location = new Point(3, 0);
+            pictureBox3.Name = "pictureBox3";
+            pictureBox3.Size = new Size(196, 160);
+            pictureBox3.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox3.TabIndex = 61;
+            pictureBox3.TabStop = false;
+            // 
             // RequestCard
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             Controls.Add(panel1);
+            Controls.Add(requestMsg);
             Margin = new Padding(0, 0, 0, 20);
             Name = "RequestCard";
-            Size = new Size(929, 160);
+            Size = new Size(1137, 160);
             flowLayoutPanel1.ResumeLayout(false);
             flowLayoutPanel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)overdueIcon).EndInit();
             ((System.ComponentModel.ISupportInitialize)bookPictureBox).EndInit();
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)extendedIcon).EndInit();
-            ((System.ComponentModel.ISupportInitialize)rentingIcon).EndInit();
-            ((System.ComponentModel.ISupportInitialize)returnedIcon).EndInit();
-            ((System.ComponentModel.ISupportInitialize)claimBookIcon).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pendingIcon).EndInit();
             borrowersPanel.ResumeLayout(false);
             borrowersPanel.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
@@ -430,6 +506,13 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             statusPanel.ResumeLayout(false);
             statusPanel.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pendingIcon).EndInit();
+            ((System.ComponentModel.ISupportInitialize)returnedIcon).EndInit();
+            ((System.ComponentModel.ISupportInitialize)rentingIcon).EndInit();
+            ((System.ComponentModel.ISupportInitialize)claimBookIcon).EndInit();
+            ((System.ComponentModel.ISupportInitialize)extendedIcon).EndInit();
+            requestMsg.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
             ResumeLayout(false);
         }
 
@@ -464,5 +547,11 @@
         private Label label11;
         private Label label3;
         private Label label1;
+        private Label appointedDate;
+        private Label label5;
+        private Button yesBtn;
+        private Button NoBtn;
+        private Panel requestMsg;
+        private PictureBox pictureBox3;
     }
 }
